@@ -1,5 +1,7 @@
 # GitLab AI MCP Installer
 
+[GitHub repository](https://github.com/Amirhossein-Mirzaei23/gitlab-ai-mcp-installer)
+
 Installs the same GitLab MCP server across the local `omp`, Pi, Claude Code, Hermes, and Codex harnesses.
 
 The installer uses `@zereight/mcp-gitlab` through one shared stdio wrapper. The wrapper reads the GitLab personal access token from `GITLAB_AI_TOKEN` at process startup and maps it to the variable expected by the MCP server. The token value is never written by this repository or by the installer.
@@ -15,7 +17,11 @@ Use the smallest GitLab token scope that matches the work. `read_api` is suffici
 
 ## Install
 
+Clone the repository and run the installer:
+
 ```sh
+git clone https://github.com/Amirhossein-Mirzaei23/gitlab-ai-mcp-installer.git
+cd gitlab-ai-mcp-installer
 ./install-gitlab-mcp.sh
 ```
 
@@ -80,4 +86,3 @@ The installer supports these environment variables when you need non-default pat
 - `CLAUDE_MCP_CONFIG`
 - `HERMES_CONFIG`
 - `CODEX_CONFIG`
-# gitlab-ai-mcp-installer
