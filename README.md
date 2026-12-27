@@ -25,6 +25,24 @@ cd gitlab-ai-mcp-installer
 ./install-gitlab-mcp.sh
 ```
 
+### Run directly from GitHub
+
+You can run the installer without cloning the repository. This still requires Bash, Python 3, and Node.js/npm (`npx`):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Amirhossein-Mirzaei23/gitlab-ai-mcp-installer/main/install-gitlab-mcp.sh | bash
+```
+
+For a reviewed download instead of piping a remote script directly to Bash:
+
+```sh
+curl -fsSLo /tmp/install-gitlab-mcp.sh \
+  https://raw.githubusercontent.com/Amirhossein-Mirzaei23/gitlab-ai-mcp-installer/main/install-gitlab-mcp.sh
+less /tmp/install-gitlab-mcp.sh
+bash /tmp/install-gitlab-mcp.sh
+rm /tmp/install-gitlab-mcp.sh
+```
+
 The script:
 
 - Installs `~/.local/bin/gitlab-mcp-wrapper.sh` with mode `700`.
