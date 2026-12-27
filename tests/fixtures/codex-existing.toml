@@ -1,0 +1,10 @@
+model = "keep-me"
+
+[mcp_servers.existing]
+command = "existing-command"
+
+[mcp_servers.gitlab]
+command = "old-command"
+
+[other]
+value = "keep-me"

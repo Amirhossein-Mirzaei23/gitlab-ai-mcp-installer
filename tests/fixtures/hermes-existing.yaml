@@ -1,0 +1,8 @@
+log_level: info
+mcp_servers:
+  existing:
+    command: existing-command
+  gitlab:
+    command: old-command
+    enabled: false
+other_setting: keep

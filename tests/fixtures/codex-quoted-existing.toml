@@ -1,0 +1,5 @@
+[mcp_servers."gitlab"]
+command = "old-command"
+
+[other]
+value = "keep-me"

@@ -1,0 +1,12 @@
+# Installer backups and temporary files
+*.bak.gitlab-mcp-*
+*.tmp.*
+*.tmp-*
+
+# Local test artifacts
+.tests-tmp/
+
+# Local environment files
+.env
+.env.*
+!.env.example

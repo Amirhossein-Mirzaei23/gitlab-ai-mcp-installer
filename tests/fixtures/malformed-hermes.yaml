@@ -1,0 +1,4 @@
+mcp_servers:
+  gitlab:
+    command: broken
+  invalid server line

@@ -1,0 +1,15 @@
+{
+  "other": {
+    "keep": true
+  },
+  "mcpServers": {
+    "existing": {
+      "type": "stdio",
+      "command": "existing-command"
+    },
+    "gitlab": {
+      "type": "stdio",
+      "command": "old-command"
+    }
+  }
+}
